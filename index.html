@@ -1,0 +1,25 @@
+# From inside your project folder
+
+# Create a simple Hello World HTML file (mac/linux example)
+echo '
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hello World</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+</body>
+
+</html>' > index.html
+
+# See that Git considers it untracked
+git status
+
+# Stage the new file
+git add index.html
+
+# Confirm it is now staged
+git status
